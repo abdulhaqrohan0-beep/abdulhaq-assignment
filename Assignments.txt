@@ -1,0 +1,214 @@
+Finding the Rectangle area:
+SQL> declare
+  2  length number;
+  3  width number;
+  4  area number;
+  5  begin
+  6  length := 10;
+  7  width := 5;
+  8  area := length * width;
+  9  dbms_output.put_line('Rectangle area: ' || area);
+ 10  end;
+ 11  /
+Rectangle area: 50
+PL/SQL procedure successfully completed.
+
+
+
+Finding the average between three numbers:
+SQL> declare
+  2  no1 number;
+  3  no2 number;
+  4  no3 number;
+  5  avg_num number;
+  6  begin
+  7  no1 := 10;
+  8  no2 := 20;
+  9  no3 := 50;
+ 10  avg_num := (no1 + no2 + no3) / 3;
+ 11  dbms_output.put_line('The Average is: ' || avg_num);
+ 12  end;
+ 13  /
+The Average is: 26.66666666666666666666666666666666666667
+PL/SQL procedure successfully completed.
+
+
+Finding the square area: 
+  1  declare
+  2  side_num number;
+  3  area number;
+  4  begin
+  5  side_num := 8;
+  6  area := side_num * side_num;
+  7  dbms_output.put_line('The square area is: ' || area);
+  8* end;
+SQL> /
+The square area is: 64
+PL/SQL procedure successfully completed.
+
+
+Finding the largest number among three numbers:
+SQL> declare
+  2  a number;
+  3  b number;
+  4  c number;
+  5  begin
+  6  a := 41;
+  7  b := 24;
+  8  c := 65;
+  9  if a > b and a > c then
+ 10  dbms_output.put_line (' The largest number is: ' || a);
+
+ 11  elsif b > a and b > c then
+ 12  dbms_output.put_line (' The largest number is: ' || b);
+
+ 13  else
+ 14  dbms_output.put_line (' The largest number is: ' || c);
+ 15  end if;
+ 16  end;
+ 17  /
+The largest number is: 65
+PL/SQL procedure successfully completed.
+
+
+
+Finding the smallest number among three numbers:
+ 1  declare
+  2  a number;
+  3  b number;
+  4  c number;
+  5  begin
+  6  a := 41;
+  7  b := 24;
+  8  c := 65;
+  9  if a < b and a < c then
+ 10  dbms_output.put_line (' The smallest number is: ' || a);
+
+ 11  elsif b < a and b < c then
+ 12  dbms_output.put_line (' The smallest number is: ' || b);
+
+ 13  else
+ 14  dbms_output.put_line (' The smallest number is: ' || c);
+ 15  end if;
+ 16* end;
+SQL> /
+The smallest number is: 24
+PL/SQL procedure successfully completed.
+
+
+Students marks calculation:
+1  declare
+  2  marks number;
+  3  begin
+  4  marks := &Enter_yourMarks;
+  5  if marks >= 90  then
+  6  dbms_output.put_line('Grade A');
+  7  elsif marks >= 80 then
+  8  dbms_output.put_line('Grade B');
+  9  elsif marks >= 70 then
+ 10  dbms_output.put_line('Grade C');
+ 11  elsif marks >= 60 then
+ 12  dbms_output.put_line('Grade D');
+ 13  else
+ 14  dbms_output.put_line('you are fail try again');
+ 15  end if;
+ 16* end;
+SQL> /
+Enter value for enter_yourmarks: 71
+Grade C
+PL/SQL procedure successfully completed.
+
+
+Finding the sum of 1.....100:
+SQL> declare
+  2  total number;
+  3  begin
+  4  total := 0;
+  5  For i IN 1..100 LOOP
+  6  total := total + i;
+  7  end loop;
+  8  dbms_output.put_line (' the sum is: ' || total);
+  9  end;
+ 10  /
+the sum is: 5050
+PL/SQL procedure successfully completed.
+
+
+Finding Factorial :
+ 1  declare
+  2  num number;
+  3  fact number;
+  4  begin
+  5  num := &Enter_number;
+  6  fact := &Enter_fact;
+  7  FOR i IN 1..num loop
+  8  fact := fact * i;
+  9  end loop;
+ 10  dbms_output.put_line('Factorial =' || fact);
+ 11* end;
+SQL> /
+Enter value for enter_number: 14
+Enter value for enter_fact: 2
+Factorial =174356582400
+PL/SQL procedure successfully completed.
+
+
+Finding the Factorial of a number:
+  1  declare
+  2  num number;
+  3  fact number;
+  4  begin
+  5* num := 5;
+  6  fact := 1;
+  7  FOR i IN 1..num LOOP
+  8  fact := fact * i;
+  9  END LOOP;
+ 10  dbms_output.put_line(' Factorial is: ' || fact);
+ 11  end;
+ 12  /
+Factorial is: 120
+PL/SQL procedure successfully completed.
+
+
+Finding the bill of electricity:
+  1  declare
+  2  units number;
+  3  bill number;
+  4  begin
+  5  units := &Enter_yourAmount;
+  6  if units <= 100 then
+  7  bill := 100 * 5;
+  8  elsif units <= 200 then
+  9  bill := (100 * 5) + (( units - 100) * 8);
+ 10  else
+ 11  bill := (100 * 5) + (100 * 8) + ((units - 200) * 10 );
+ 12  end if;
+ 13  dbms_output.put_line('Your bill is : ' || bill);
+ 14* end;
+Enter value for enter_youramount: 100
+Your bill is : 500
+
+PL/SQL procedure successfully completed.
+
+Enter value for enter_youramount: 120
+Your bill is : 660
+
+PL/SQL procedure successfully completed.
+
+
+
+
+Finding the Degree of Fahrenheit :
+SQL> declare
+  2  celsius number;
+  3  f number;
+  4  begin
+  5  celsius := &Enter_yourNumber;
+  6  f := (celsius * 9/5) + 32;
+  7  dbms_output.put_line (' Fahrenheit is: ' || f);
+  8  end;
+  9  /
+Enter value for enter_yournumber: 14
+Fahrenheit is: 57.2
+PL/SQL procedure successfully completed.
+
